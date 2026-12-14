@@ -1,0 +1,27 @@
+{
+  "pages": 27,
+  "widths_all_pages": [
+    1440,
+    390,
+    320
+  ],
+  "extra_home_widths": [
+    600,
+    768,
+    1024,
+    1920
+  ],
+  "missing_local_assets": 0,
+  "broken_images": 0,
+  "javascript_errors": 0,
+  "horizontal_overflow": 0,
+  "functional_checks": [
+    "Mobile menu and Escape",
+    "Email preview, no email sent",
+    "Gallery next image with keyboard (Veinge)"
+  ],
+  "notes": [
+    "One long gallery title fixed and verified at 320px.",
+    "Forms open an email draft in visitor mail application; no server submission."
+  ]
+}

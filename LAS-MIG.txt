@@ -1,0 +1,7 @@
+Ladda upp hela innehållet till GitHub Pages eller ett statiskt webbhotell. index.html ligger direkt i roten. Behåll assets, alla HTML-sidor, styles.css, script.js och .nojekyll. Inget byggsteg krävs.
+
+Granskningsversion med noindex. Se över domän, URL-mappning, canonical, sitemap och indexering inför skarp publicering.
+
+Kontaktformuläret visar ett e-postutkast som besökaren själv skickar från sin e-postapp. Ingen serverleverans ingår.
+
+Källor, bildmaterial och faktakontroller finns i SOURCE-NOTES.md och på sidan bildkallor.html. Bildrättigheter behöver bekräftas av företaget före skarp publicering.
